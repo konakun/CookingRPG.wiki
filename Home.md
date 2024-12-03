@@ -9,8 +9,11 @@ Script
 
 
 Art
+
 Icons (32x32)
+
 [Food Icons](https://ghostpixxells.itch.io/pixelfood)
 [Mart Icons](https://ghostpixxells.itch.io/pixel-mart)
 [Other Icons for Food](https://itch.io/game-assets/tag-food/tag-pixel-art)
+
 [Tilesets](https://itch.io/game-assets/tag-rpgmaker/tag-tileset)
